@@ -1,0 +1,7 @@
+OPENAI_API_KEY = "sk-abcdefghijklmnopqrstuvwxyz1234567890ABCD"
+GROQ_API_KEY = "gsk_abcdefghijklmnopqrstuvwxyz1234567890AB"
+GEMINI_KEY = "AIzaSyAbCdEfGhIjKlMnOpQrStUvWxYz1234567"
+HF_TOKEN = "hf_abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMN"
+ANTHROPIC_KEY = "sk-ant-abcdefghijklmnopqrstuvwxyz1234567890"
+AWS_KEY = "AKIAABCDEFGHIJKLMNOP"
+random_secret = "Zx9qP2vL8mK1rT6wN4jH7bC3dF5gA0sE"

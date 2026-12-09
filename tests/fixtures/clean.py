@@ -1,0 +1,5 @@
+OPENAI_API_KEY = "your-api-key-here"
+GROQ_API_KEY = "sk-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+EXAMPLE = "<your-api-key>"
+DB_PASSWORD_PLACEHOLDER = "changeme"
+NORMAL_VARIABLE = "this is just regular code, nothing secret here at all"

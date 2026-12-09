@@ -1,0 +1,7 @@
+- id: ai-secrets-guard
+  name: AI Secrets Guard
+  description: Blocks commits containing AI provider API keys, cloud secrets, or keys leaked into Jupyter notebook outputs.
+  entry: ai-secrets-guard
+  language: python
+  types_or: [text, jupyter]
+  pass_filenames: true
