@@ -2,6 +2,8 @@
 secret scanners miss, since a printed key in a cell's output never shows up
 in a normal source-code diff review)."""
 
+from __future__ import annotations
+
 import json
 
 from .scanner import Finding, scan_text

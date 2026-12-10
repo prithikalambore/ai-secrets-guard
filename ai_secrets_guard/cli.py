@@ -1,6 +1,8 @@
 """Entry point used both as a pre-commit hook and a GitHub Action: scans the
 files passed on argv (pre-commit passes the staged file list automatically)."""
 
+from __future__ import annotations
+
 import sys
 from pathlib import Path
 

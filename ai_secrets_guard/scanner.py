@@ -1,5 +1,7 @@
 """Core scan engine: runs known-key patterns + entropy fallback over a block of text."""
 
+from __future__ import annotations
+
 from dataclasses import dataclass
 
 from .entropy import find_high_entropy_candidates
